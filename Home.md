@@ -23,7 +23,9 @@ Go to https://grafana.com/ and register a free account. Grafana prides itself on
 
 # Minimal OpenTelemetry Collector
 
-See this [guide](https://opentelemetry.io/docs/collector/) for getting started with the Open Telemetry collector. An example OpenTelemetry Collector that connects to the Grafana cloud is below. Make sure to replace the placeholder values with real values taken from your Grafana account Prometheus endpoint settings.
+Download the latest version from the [releases](https://github.com/open-telemetry/opentelemetry-collector-releases/releases) page. 
+
+An example `OpenTelemetry Collector` config that connects the collector to the Grafana cloud is below. Make sure to replace the placeholder values with real values taken from your Grafana account Prometheus endpoint settings.
 
 ```yaml
 receivers:
@@ -51,6 +53,8 @@ service:
 Once you have configured the `OpenTelemetry Collector` then run it.
 
 For a more in-depth configuration file that records OS level metrics and relies on the Contrib release of OpenTelemetry see [OpenTelemetry Advanced Config](https://github.com/DCS-gRPC/Telemachus/wiki/OtelCol-Advanced)
+
+See this [guide](https://opentelemetry.io/docs/collector/) background information on getting started with the Open Telemetry ecosystem. 
 
 # Telemachus
 
