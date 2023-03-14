@@ -71,3 +71,9 @@ permissions, making sure to change the path to point to the correct location.
 ```
 New-Service -Name Telemachus -BinaryPathName C:\YOUR\PATH\TO\Telemachus.exe -Description "Metrics application for DCS-gRPC" -DisplayName "Telemachus" -StartupType Automatic
 ```
+
+# Startup
+
+Make sure the `DCS Dedicated Server` is running, make sure that `DCS-gRPC` is installed and running and make sure that the `OpenTelemetry Collector` and `Telemachus` are running.
+
+At this point metrics will be flowing into the Prometheus database in the Grafana Cloud.
