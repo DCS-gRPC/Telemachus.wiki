@@ -12,7 +12,7 @@ graph TD;
 
 * `DCS-Dedicated-Server` Is your actual DCS dedicated server written by Eagle Dynamics.
 * `DCS-gRPC` Is a plugin for the DCS server, written by volunteers, that allows for remote access to APIs.
-* `Telemachus` Connects to `DCS-gRPC` and uses various APIs to collect metrics to post them to an OpenTelemetry endpoint.
+* `Telemachus` Connects to DCS-gRPC and uses various APIs to collect metrics to post them to an OpenTelemetry endpoint.
 * `OpenTelemetry-Collector` is a program written by the OpenTelemetry foundation that listens to metrics and can transform and distribute them.
 * `Grafana Cloud` is a SaaS that receives metrics and allows you to visualise, alarm and perform other actions based on metrics.
 
