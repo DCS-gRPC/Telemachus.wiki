@@ -6,6 +6,17 @@ _Note that, even as an example guide, it is expected that readers are technologi
 
 **Familiarity with the OpenTelemetry ecosystem is a big advantage.**
 
+This guide will create the following system where data flows from DCS to the Grafana cloud:
+
+
+```mermaid
+graph TD;
+    DCS-Dedicated-Server-->DCS-gRPC;
+    DCS-gRPC-->Telemachus;
+    Telemachus-->OpenTelemetry-Collector;
+    OpenTelemetry-Collector-->Grafana-Cloud;
+```
+
 # Grafana setup
 
 Go to https://grafana.com/ and register a free account. Grafana prides itself on having an (actually useful) free forever plan. The amount of Data collected by Telemachus can fit within these limits.
@@ -40,6 +51,8 @@ service:
 For a more in-depth configuration file that records OS level metrics and relies on the Contrib release of OpenTelemetry see [OpenTelemetry Advanced Config](https://github.com/DCS-gRPC/Telemachus/wiki/OtelCol-Advanced)
 
 # Telemachus
+
+This guide assumes you are running `Telemachus` on the same server as the `OpenTelemetry Collector`
 
 1. Download Telemachus from https://github.com/DCS-gRPC/Telemachus/releases and extract into a folder of your choice.
 2. Modify the `configuration.yaml` file to suit your installation. The file
