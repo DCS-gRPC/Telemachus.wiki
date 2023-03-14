@@ -37,7 +37,7 @@ service:
      exporters: [prometheusremotewrite, logging]
 ```
 
-For a more in-depth configuration file that relies on the Contrib release of OpenTelemetry see [OpenTelemetry Advanced Config]
+For a more in-depth configuration file that relies on the Contrib release of OpenTelemetry see [OpenTelemetry Advanced Config](https://github.com/DCS-gRPC/Telemachus/wiki/OtelCol-Advanced)
 
 # Telemachus
 
