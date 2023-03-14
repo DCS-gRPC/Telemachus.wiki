@@ -1,4 +1,5 @@
-The following configuration will collect OS level metrics for Windows machines on a per-second basis. It **requires** the `contrib` version of the OpenTelemetry collector to be downloaded.
+The following configuration will collect OS level metrics for Windows machines on a per-second basis. It **requires** the `contrib` version of the OpenTelemetry collector to be downloaded from the [releases page](https://github.com/open-telemetry/opentelemetry-collector-releases/releases) so make sure you get the correct version. For windows users this will be 
+`otelcol-contrib_N.NN.N_windows_amd64.tar.gz`. You might need to press the "Show More Assets" button.
 
 Replace `SERVER_SHORT_NAME` in the following config with a short identifier that identifies the server. If you do not want to do this and will only ever run one server then you can delete the `server_short_name: SERVER_SHORT_NAME` attribute lines.
 
