@@ -74,3 +74,11 @@ New-Service -Name Telemachus -BinaryPathName C:\YOUR\PATH\TO\Telemachus.exe -Des
 Make sure the `DCS Dedicated Server` is running, make sure that `DCS-gRPC` is installed and running and make sure that the `OpenTelemetry Collector` and `Telemachus` are running.
 
 At this point metrics will be flowing into the Prometheus database in the Grafana Cloud.
+
+# Grafana Dashboard
+
+Access your grafana instance, create a dashboard and paste the following JSON to create a dashboard with a single Graph measuring server FPS.
+
+```json
+TODO
+```
