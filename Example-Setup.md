@@ -1,13 +1,6 @@
 # Example Setup
 
-This setup is an example that uses the Grafana cloud to collect, store and display metrics.
-
-_Note that, even as an example guide, it is expected that readers are technologically savvy and able to explore new systems by themselves without relying on hand-holding as._
-
-**Familiarity with the OpenTelemetry ecosystem is a big advantage.**
-
-This guide will create the following system where data flows from DCS to the Grafana cloud:
-
+This setup is an example that uses the Grafana cloud to collect, store and display metrics. This guide will setup the following systems where data flows from DCS to the Grafana cloud:
 
 ```mermaid
 graph TD;
