@@ -649,5 +649,3 @@ Access your grafana instance, create a dashboard and paste the following panel J
   "weekStart": ""
 }
 ```
-
-Learning how to create new graphs is out of scope for this example.
