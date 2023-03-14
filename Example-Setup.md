@@ -18,7 +18,7 @@ Go to https://grafana.com/ and register a free account. Grafana prides itself on
 
 Download the latest version from the [releases](https://github.com/open-telemetry/opentelemetry-collector-releases/releases) page. 
 
-An example `OpenTelemetry Collector` config that connects the collector to the Grafana cloud is below. Make sure to replace the placeholder values with real values taken from your Grafana account Prometheus endpoint settings.
+An example OpenTelemetry Collector config that connects the collector to the Grafana cloud is below. Make sure to replace the placeholder values with real values taken from your Grafana account Prometheus endpoint settings.
 
 ```yaml
 receivers:
@@ -51,7 +51,7 @@ See this [guide](https://opentelemetry.io/docs/collector/) background informatio
 
 # Telemachus
 
-This guide assumes you are running `Telemachus` on the same server as the `OpenTelemetry Collector`. The `OpenTelemetry Collector` must be running for Telemachus to connect to it.
+This guide assumes you are running Telemachus on the same server as the OpenTelemetry Collector. The OpenTelemetry Collector must be running for Telemachus to connect to it.
 
 1. Download Telemachus from https://github.com/DCS-gRPC/Telemachus/releases and extract into a folder of your choice.
 2. Modify the `configuration.yaml` file to suit your installation. The file
@@ -71,9 +71,9 @@ New-Service -Name Telemachus -BinaryPathName C:\YOUR\PATH\TO\Telemachus.exe -Des
 
 # Startup
 
-Make sure the `DCS Dedicated Server` is running, make sure that `DCS-gRPC` is installed and running and make sure that the `OpenTelemetry Collector` and `Telemachus` are running.
+Make sure the DCS Dedicated Server is running, make sure that DCS-gRPC is installed and running and make sure that the OpenTelemetry Collector and Telemachus are running.
 
-At this point metrics will be flowing into the Prometheus database in the Grafana Cloud.
+At this point, if everything is working, then metrics will be flowing into the Prometheus database in the Grafana Cloud.
 
 # Grafana Dashboard
 
