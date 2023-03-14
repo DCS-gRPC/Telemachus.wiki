@@ -8,7 +8,7 @@ The below graph is an example of the kind of things that Telemachus enables alon
 
 # Technical Skill Level
 
-The OpenTelemetry system can be daunting to non-technologically savvy users. Due to this and the lack of time to support Telemachus; it is expected that readers are technologically savvy and able to explore new systems by themselves. If you run a server and do not feel confident then talk to a techy member of your community.
+The OpenTelemetry system can be daunting to non-technologically savvy users as it is designed for System Admins, Software Developers and the like and the documentation is aimed at this audience. Due to this and the lack of time to the developer has to support Telemachus; it is expected that readers are technologically savvy and able to explore and learn new systems by themselves. If you run a server and do not feel confident then talk to a techy member of your community.
 
 # Example Setup
 
