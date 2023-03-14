@@ -1,6 +1,10 @@
 # Example Setup
 
-This setup is an example that uses the Grafana cloud to collect, store and display metrics. Note that, even as an example guide, it is expected that readers are technologically savvy and able to explore new systems by themselves without relying on hand-holding.
+This setup is an example that uses the Grafana cloud to collect, store and display metrics.
+
+_Note that, even as an example guide, it is expected that readers are technologically savvy and able to explore new systems by themselves without relying on hand-holding as._
+
+**Familiarity with the OpenTelemetry ecosystem is a big advantage.**
 
 # Grafana setup
 
@@ -31,4 +35,24 @@ service:
      receivers: [otlp]
      processors: [batch]
      exporters: [prometheusremotewrite, logging]
+```
+
+For a more in-depth configuration file that relies on the Contrib release of OpenTelemetry see [OpenTelemetry Advanced Config]
+
+# Telemachus
+
+1. Download Telemachus from URL and extract into a folder of your choice.
+2. Modify the `configuration.yaml` file to suit your installation. The file
+   has comments that explain the various options.
+3. Run the bot using the `Telemachus.exe` or optionally run as a Windows Service
+   (See below). For the initial runs we recommend not running as a service
+   to make sure everything is setup correctly.
+
+## Install as a windows service
+
+Run the following command in a Powershell window with administrator
+permissions, making sure to change the path to point to the correct location.
+
+```
+New-Service -Name Telemachus -BinaryPathName C:\YOUR\PATH\TO\Telemachus.exe -Description "Metrics application for DCS-gRPC" -DisplayName "Telemachus" -StartupType Automatic
 ```
