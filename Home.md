@@ -6,7 +6,7 @@ The below graph is an example of the kind of things that Telemachus enables alon
 
 ![image](https://user-images.githubusercontent.com/21911/225064942-d743f173-0192-494d-8af6-91d982ec6d76.png)
 
-# Assumptions I am making about you, the reader
+# Technical Skill Level
 
 The OpenTelemetry system can be daunting to non-technologically savvy users. Due to this and the lack of time to support Telemachus; it is expected that readers are technologically savvy and able to explore new systems by themselves. If you run a server and do not feel confident then talk to a techy member of your community.
 
