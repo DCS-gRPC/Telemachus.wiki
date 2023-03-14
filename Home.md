@@ -17,7 +17,7 @@ graph TD;
     OpenTelemetry-Collector-->Grafana-Cloud;
 ```
 
-# Grafana setup
+# Grafana Account
 
 Go to https://grafana.com/ and register a free account. Grafana prides itself on having an (actually useful) free forever plan. The amount of Data collected by Telemachus can fit within these limits.
 
@@ -48,11 +48,13 @@ service:
      exporters: [prometheusremotewrite, logging]
 ```
 
+Once you have configured the `OpenTelemetry Collector` then run it.
+
 For a more in-depth configuration file that records OS level metrics and relies on the Contrib release of OpenTelemetry see [OpenTelemetry Advanced Config](https://github.com/DCS-gRPC/Telemachus/wiki/OtelCol-Advanced)
 
 # Telemachus
 
-This guide assumes you are running `Telemachus` on the same server as the `OpenTelemetry Collector`
+This guide assumes you are running `Telemachus` on the same server as the `OpenTelemetry Collector`. The `OpenTelemetry Collector` must be running for Telemachus to connect to it.
 
 1. Download Telemachus from https://github.com/DCS-gRPC/Telemachus/releases and extract into a folder of your choice.
 2. Modify the `configuration.yaml` file to suit your installation. The file
