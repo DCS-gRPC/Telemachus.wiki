@@ -6,9 +6,13 @@ The below graph is an example of the kind of things that Telemachus enables alon
 
 ![image](https://user-images.githubusercontent.com/21911/225064942-d743f173-0192-494d-8af6-91d982ec6d76.png)
 
-# Technical Skill Level
+# Technical Skill Level & Support
 
-The OpenTelemetry system can be daunting to non-technologically savvy users as it is designed for System Admins, Software Developers and the like and the documentation is aimed at this audience. Due to this and the lack of time to the developer has to support Telemachus; it is expected that readers are technologically savvy and able to explore and learn new systems by themselves. If you run a server and do not feel confident then talk to a techy member of your community.
+The OpenTelemetry system can be daunting to non-technologically savvy users as it is designed for System Admins, Software Developers and the like and the documentation is aimed at this audience.
+
+Due to this and the lack of time to the developer has to support Telemachus; it is expected that readers are technologically savvy and able to explore and learn new systems by themselves. If you run a server and do not feel confident then talk to a techy member of your community.
+
+RurouniJones (The developer) will not be providing support for this. Feel free to ask questions in the [Discord](https://discord.com/invite/9RqyTJt) and maybe the community can help but do not message him directly.
 
 # Example Setup
 
