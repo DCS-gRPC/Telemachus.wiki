@@ -16,6 +16,10 @@ graph TD;
 * `OpenTelemetry-Collector` is a program written by the OpenTelemetry foundation that listens to metrics and can transform and distribute them.
 * `Grafana Cloud` is a SaaS that receives metrics and allows you to visualise, alarm and perform other actions based on metrics.
 
+# DCS-gRPC
+
+It is assumed that you already have DCS-gRPC setup. See the installation guide for it if you haven't yet set it up.
+
 # Grafana Account
 
 Go to https://grafana.com/ and register a free account. Grafana prides itself on having an (actually useful) free forever plan. The amount of Data collected by Telemachus can fit within these limits.
